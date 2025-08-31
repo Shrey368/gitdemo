@@ -16,6 +16,7 @@ public class actions {
 		//Thread.sleep(2000);
 		//a.moveToElement(driver.findElement(By.cssSelector("input[id='twotabsearchtextbox']"))).click().keyDown(Keys.SHIFT).sendKeys("laptop").doubleClick().build().perform();
 		//a.moveToElement(driver.findElement(By.cssSelector("input[aria-label='Search Amazon.in']"))).click().keyDown(Keys.SHIFT).sendKeys("laptop").doubleClick().build().perform();
+		//hi how are you
 
 	}
 
